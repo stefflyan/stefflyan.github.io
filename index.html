@@ -566,6 +566,16 @@ textarea:focus{border-color:var(--c)}
 @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 @media (max-width:560px){ .gmodes{grid-template-columns:1fr 1fr;gap:8px} .gmode{padding:8px} .gmode small{display:none} .gmode .gi{width:32px;height:32px} .pairs{gap:8px} .ptile{font-size:14px;padding:8px} .bbtns .btn{font-size:16px} }
 
+
+/* v8 banks / hacks */
+.tbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:10px 14px;margin:6px 0 14px;box-shadow:0 4px 0 var(--line);position:sticky;top:6px;z-index:3}
+.tinfo{display:flex;flex-direction:column;gap:2px;font-weight:700;font-size:14px}.tinfo b:first-child{font-size:16px}
+.tinfo span{color:var(--muted)}.tinfo span b{color:var(--ct)}
+.hackbox{display:flex;gap:12px;align-items:flex-start;margin-top:18px;padding:14px 16px;border-radius:18px;background:color-mix(in srgb,var(--c) 10%,var(--surface));border:2px dashed color-mix(in srgb,var(--c) 45%,transparent);font-weight:600;line-height:1.5}
+.hackbox .hi{font-size:24px;flex:none}
+.hackbox b:first-child{display:block;color:var(--ct);margin-bottom:2px}
+.fmore,.hmore{margin-left:6px;vertical-align:middle;padding:3px 10px!important;font-size:12.5px!important}
+.hlist{margin:0;padding-left:20px;display:grid;gap:8px;line-height:1.5}
 </style>
 </head>
 <body class="sec-intro">
@@ -777,6 +787,35 @@ textarea:focus{border-color:var(--c)}
     <div id="tfns2"></div>
   </div>
 </section>
+<section class="slide sec-r" id="s-rx1" data-title="Чтение: отработка 1" data-sec="Чтение" data-say="Новый набор текстов в формате ОГЭ. Сначала читай вопросы!">
+  <div class="inner">
+    <span class="kicker a">✍️ Отработка · формат ОГЭ · набор 1</span>
+    <h2 class="a">Озеро Байкал и летний научный лагерь</h2>
+    <h3 class="a">Задание 12</h3>
+    <p class="lead a">Ты готовишь проект об озере Байкал. Определи, в каком из текстов A–F есть ответ на вопросы 1–7. <mark>Один вопрос останется без ответа.</mark></p>
+    <div class="statements a" id="rx1q"></div>
+    <div id="rx1t"></div>
+    <h3 class="a" style="margin-top:26px">Задания 13–19 · True, False или Not stated?</h3>
+    <p class="lead a">Прочитай текст. Определи, какие утверждения соответствуют содержанию текста (1 — True), какие не соответствуют (2 — False) и о чём в тексте не сказано (3 — Not stated).</p>
+    <div class="passage a" id="rx1p"></div>
+    <div id="rx1s"></div>
+  </div>
+</section>
+<section class="slide sec-r" id="s-rx2" data-title="Чтение: отработка 2" data-sec="Чтение" data-say="Новый набор текстов в формате ОГЭ. Сначала читай вопросы!">
+  <div class="inner">
+    <span class="kicker a">✍️ Отработка · формат ОГЭ · набор 2</span>
+    <h2 class="a">Шоколад и волонтёр из приюта</h2>
+    <h3 class="a">Задание 12</h3>
+    <p class="lead a">Ты готовишь проект об истории шоколада. Определи, в каком из текстов A–F есть ответ на вопросы 1–7. <mark>Один вопрос останется без ответа.</mark></p>
+    <div class="statements a" id="rx2q"></div>
+    <div id="rx2t"></div>
+    <h3 class="a" style="margin-top:26px">Задания 13–19 · True, False или Not stated?</h3>
+    <p class="lead a">Прочитай текст. Определи, какие утверждения соответствуют содержанию текста (1 — True), какие не соответствуют (2 — False) и о чём в тексте не сказано (3 — Not stated).</p>
+    <div class="passage a" id="rx2p"></div>
+    <div id="rx2s"></div>
+  </div>
+</section>
+
 
 <!-- GRAMMAR OVERVIEW with accordions -->
 <section class="slide sec-g" id="s-gram" data-title="Грамматика: шпаргалки" data-sec="Грамматика" data-say="Нажимай на темы — откроются шпаргалки с правилами!">
@@ -925,6 +964,7 @@ textarea:focus{border-color:var(--c)}
   <div class="inner">
     <span class="kicker a">✍️ Тренажёр · впиши форму</span>
     <h2 class="a">Поставь глагол в нужное время</h2>
+    <p class="lead a"><b>Банк заданий:</b> каждый раз 10 новых. Жми <b>«Новый тест»</b> — задания не повторятся, пока не пройдёшь весь банк.</p>
     <p class="lead a">Впиши ответ и нажми <kbd>Enter</kbd> или «Проверить». Как в бланке — <b>без лишних слов</b>. Задания уровня ОГЭ: прямых маркеров почти нет, время подсказывает <mark>смысл всего предложения</mark>.</p>
     <div id="q-tenses"></div>
   </div>
@@ -964,6 +1004,7 @@ textarea:focus{border-color:var(--c)}
   <div class="inner">
     <span class="kicker a">✍️ Тренажёр</span>
     <h2 class="a">Пассив, if и I wish</h2>
+    <p class="lead a">10 случайных заданий из банка. «Новый тест» — следующие 10 без повторов.</p>
     <div id="q-passive"></div>
   </div>
 </section>
@@ -1013,6 +1054,7 @@ textarea:focus{border-color:var(--c)}
   <div class="inner">
     <span class="kicker a">✍️ Тренажёр</span>
     <h2 class="a">Сравнение, местоимения, числа</h2>
+    <p class="lead a">10 случайных заданий из банка. «Новый тест» — следующие 10 без повторов.</p>
     <div id="q-forms"></div>
   </div>
 </section>
@@ -1268,7 +1310,7 @@ textarea:focus{border-color:var(--c)}
   <div class="inner">
     <span class="kicker a">✍️ Тренажёр</span>
     <h2 class="a">Образуй однокоренное слово</h2>
-    <p class="lead a">Определи <b>часть речи</b> по соседям, а потом подбирай <b>суффикс</b>.</p>
+    <p class="lead a">Определи <b>часть речи</b> по соседям, а потом подбирай <b>суффикс</b>. Банк больше 100 заданий: жми «Новый тест» — повторов не будет.</p>
     <div id="q-wf"></div>
   </div>
 </section>
@@ -1282,6 +1324,9 @@ textarea:focus{border-color:var(--c)}
     <div class="tip warn a"><div class="ic">🪤</div><div>Здесь спрятаны <b>настоящие ловушки ОГЭ</b>: глагол, похожий на другой, согласование времён, Past Perfect без подсказки, отрицательная приставка «по смыслу».</div></div>
     <div id="full1"></div>
     <div id="full2"></div>
+    <h3 class="a" style="margin-top:26px">🎲 Случайный тест 20–34</h3>
+    <p class="lead a">15 заданий из общего банка грамматики и словообразования. Каждый раз — новые.</p>
+    <div id="q-mix"></div>
     <div class="a"><p class="srcnote">Текст и задания взяты из официального демонстрационного варианта ОГЭ по английскому языку (ФИПИ, опубликован в 2026 году) — с сайта официальных вариантов «Решу ОГЭ» (en-oge.sdamgia.ru). В задании 25 в исходном файле обрезана часть предложения — мы её восстановили по смыслу.</p></div>
   </div>
 </section>
@@ -1447,6 +1492,14 @@ textarea:focus{border-color:var(--c)}
 </section>
 
 <!-- FINAL -->
+<section class="slide sec-t" id="s-hacks" data-title="Лайфхаки для запоминания" data-sec="Итоги" data-say="Мои любимые лайфхаки — все в одном месте 🧠">
+  <div class="inner">
+    <span class="kicker a">🧠 Шпаргалка Тефи</span>
+    <h2 class="a">Лайфхаки для запоминания</h2>
+    <p class="lead a">Все приёмы, которые помогают запомнить слова, правила и формат экзамена, собраны по разделам. Открой раздел и выбери 1–2 лайфхака, которые подходят именно тебе.</p>
+    <div class="accs a" id="hacksAll"></div>
+  </div>
+</section>
 <section class="slide sec-t" id="s-final" data-title="Итоговый тест" data-sec="Итоговый тест" data-say="Это настоящий тест: ответы проверятся только в конце. Не торопись!">
   <div class="inner">
     <span class="kicker a">🏁 Проверь себя</span>
@@ -1690,7 +1743,7 @@ const MOTIV=['Каждый эксперт когда-то был новичко�
 const tipQ={}, clickN={}; let factQ=[], motQ=[];
 function nextLine(key){ clickN[key]=(clickN[key]||0)+1; if(!tipQ[key]) tipQ[key]=shuffle(TIPS[key]||TIPS.intro); if(clickN[key]%2===1&&tipQ[key].length) return ['Совет от Тефи',tipQ[key].shift()]; if(!factQ.length) factQ=shuffle(FACTS); return ['А ты знал?',factQ.shift()]; }
 function nextMot(){ if(!motQ.length) motQ=shuffle(MOTIV); return motQ.shift(); }
-mascot.addEventListener('click',()=>{ ac(); react('jump'); sfx.flap(); const s=slides[cur]; const key=(s?[...s.classList].find(c=>c.startsWith('sec-')):'sec-intro').replace('sec-',''); const [h,t]=nextLine(key); say(`<span class="who">${h}</span>${h==='А ты знал?'?'🤓':'💡'} ${t}<span class="enc">${nextMot()}</span>`,'',7500); });
+mascot.addEventListener('click',()=>{ ac(); react('jump'); sfx.flap(); const s=slides[cur]; const key=(s?[...s.classList].find(c=>c.startsWith('sec-')):'sec-intro').replace('sec-',''); const [h,t,ic]=nextLine2(secKey(s)); say(`<span class="who">${h}</span>${ic} ${t}<span class="enc">${nextMot()}</span>`,'',7500); });
 
 function toast(icon,text){ const t=el('div','toast',`<span class="ti">${icon}</span><span>${text}</span>`); $('#toasts').appendChild(t); setTimeout(()=>{ t.classList.add('out'); setTimeout(()=>t.remove(),400); },2800); }
 
@@ -2440,6 +2493,404 @@ const mm=$('#mailModelBox');
 mm.innerHTML=modelHTML(MODEL35);
 $('#mailModel').onclick=e=>{ mm.classList.toggle('show'); e.currentTarget.textContent=mm.classList.contains('show')?'🙈 Скрыть образец':'👀 Показать образец'; sfx.pop(); };
 
+
+/* ================= BIG BANKS v8 ================= */
+const _G=(s,w,a,ex)=>({s,w,a:a.split('|'),ex,k:'gram'});
+const _W=(s,w,a,ex)=>({s,w,a:a.split('|'),ex,k:'wf'});
+const BANK_TENSES=Q_TENSES.map(x=>({...x,k:'gram'})).concat([
+ _G('My little sister ___ to music every evening before bed.','LISTEN','listens','every evening — привычка → Present Simple; she → окончание -s: <b>listens</b>.'),
+ _G('Look! The children ___ a snowman in the yard.','BUILD','are building','Look! — действие прямо сейчас → Present Continuous: <b>are building</b>.'),
+ _G('We ___ our grandparents in the village last weekend.','VISIT','visited','last weekend → Past Simple: <b>visited</b>.'),
+ _G('While I ___ dinner, somebody knocked at the door.','COOK','was cooking','Длинное действие в прошлом, которое прервали (knocked) → Past Continuous: <b>was cooking</b>.'),
+ _G('I ___ this film three times — it’s my favourite!','SEE','have seen','Опыт до сегодняшнего дня (three times, без даты) → Present Perfect: <b>have seen</b>.'),
+ _G('Kate ___ her keys, so now she can’t open the door.','LOSE','has lost','Результат важен сейчас (can’t open now) → Present Perfect: <b>has lost</b>.'),
+ _G('When we arrived at the station, the train ___.','ALREADY LEAVE','had already left','Сначала ушёл поезд, потом мы пришли → Past Perfect: <b>had already left</b>.'),
+ _G('Tom promised that he ___ me with my project.','HELP','would help','promised (прошлое) + будущее действие → <b>would help</b> (согласование времён).'),
+ _G('Don’t worry, I ___ you as soon as I get home.','CALL','will call|’ll call|\'ll call','Обещание о будущем → <b>will call</b>. После as soon as стоит get, а в главной части — will.'),
+ _G('The Earth ___ around the Sun.','GO','goes','Факт, который всегда правда → Present Simple, it → <b>goes</b> (go + es).'),
+ _G('My father ___ coffee — he prefers tea.','NOT DRINK','doesn’t drink|does not drink|doesn\'t drink','Привычка + he + отрицание → <b>doesn’t drink</b> (после does глагол без -s!).'),
+ _G('At 8 o’clock yesterday evening we ___ a football match on TV.','WATCH','were watching','Точный момент в прошлом (at 8 o’clock yesterday) → Past Continuous: <b>were watching</b>.'),
+ _G('Shakespeare ___ about 37 plays.','WRITE','wrote','Шекспир жил в прошлом, всё закончено → Past Simple: write – <b>wrote</b> – written.'),
+ _G('She ___ in this town since she was born.','LIVE','has lived|has been living','since + до сих пор → Present Perfect: <b>has lived</b>.'),
+ _G('They ___ for the bus for twenty minutes when it finally came.','WAIT','had been waiting|had waited','Ждали <b>до</b> момента в прошлом (came) → <b>had been waiting</b> / had waited.'),
+ _G('The museum ___ at 10 a.m. every day.','OPEN','opens','Расписание → Present Simple: <b>opens</b>.'),
+ _G('I ___ to the cinema tomorrow: I have a lot of homework.','NOT GO','won’t go|will not go|am not going|won\'t go|\'m not going','tomorrow + отрицание → <b>won’t go</b> (или am not going — это план).'),
+ _G('Yesterday my brother ___ off his bike and hurt his knee.','FALL','fell','Yesterday → Past Simple: fall – <b>fell</b> – fallen.'),
+ _G('When I came into the room, my parents ___ about the holidays.','TALK','were talking','Процесс шёл, когда я вошёл → Past Continuous: <b>were talking</b>.'),
+ _G('She said that she ___ the book before.','READ','had read','said + before → действие раньше другого прошлого → Past Perfect: <b>had read</b>.'),
+ _G('Ann ___ her homework yet, so she can’t go out.','NOT FINISH','hasn’t finished|has not finished|hasn\'t finished','yet + результат сейчас → Present Perfect: <b>hasn’t finished</b>.'),
+ _G('We ___ a new car last month.','BUY','bought','last month → Past Simple: buy – <b>bought</b>.'),
+ _G('Listen! Somebody ___ the piano upstairs.','PLAY','is playing','Listen! → сейчас: <b>is playing</b> (somebody — ед. число).'),
+ _G('I knew that the exam ___ difficult.','BE','would be','knew (прошлое) + будущее → <b>would be</b>.'),
+ _G('My mum usually ___ breakfast at seven.','MAKE','makes','usually → Present Simple, she → <b>makes</b>.'),
+ _G('He ___ his leg while he was skiing in the mountains.','BREAK','broke','Короткое действие на фоне was skiing → Past Simple: break – <b>broke</b>.'),
+ _G('By the end of the lesson yesterday we ___ all the exercises.','DO','had done','By … yesterday → к моменту в прошлом → Past Perfect: <b>had done</b>.'),
+ _G('Mike ___ a shower when the phone rang.','HAVE','was having','Процесс прервал звонок → <b>was having</b> (have a shower — действие, его можно ставить в Continuous).'),
+ _G('I’m sure you ___ the exam tomorrow.','PASS','will pass','I’m sure + tomorrow → предсказание: <b>will pass</b>.'),
+ _G('The teacher asked us why we ___ late.','BE','were','asked (прошлое) → в косвенном вопросе тоже прошлое: <b>were</b>.'),
+ _G('My cousins ___ in Spain now — they are on holiday.','STAY','are staying','now + временно → Present Continuous: <b>are staying</b>.'),
+ _G('It’s the first time I ___ such a delicious cake.','TRY','have tried|have ever tried','It’s the first time… → всегда Present Perfect: <b>have tried</b>.'),
+ _G('Last summer we ___ in the sea every day.','SWIM','swam','Last summer → Past Simple: swim – <b>swam</b> – swum.'),
+ _G('Nick ___ his grandmother every Sunday.','PHONE','phones','every Sunday → Present Simple, he → <b>phones</b>.'),
+ _G('The students ___ the test before the bell rang.','FINISH','had finished','before the bell rang → сначала закончили → Past Perfect: <b>had finished</b>.'),
+ _G('He ___ his friend at the airport two hours ago.','MEET','met','ago → Past Simple: meet – <b>met</b>.'),
+ _G('I ___ a strange noise in the middle of the night and woke up.','HEAR','heard','Цепочка событий в прошлом → Past Simple: hear – <b>heard</b>.'),
+ _G('Our dog always ___ when somebody rings the doorbell.','BARK','barks','always → Present Simple, it → <b>barks</b>.'),
+ _G('Where is Dad? — He ___ the car in the garage.','WASH','is washing','Где он сейчас? Что делает? → <b>is washing</b>.'),
+ _G('We ___ each other for ten years — since the first form.','KNOW','have known','for ten years + до сих пор; know — глагол состояния, без -ing → <b>have known</b>.'),
+ _G('The film ___ at seven, so don’t be late.','START','starts','Расписание сеанса → Present Simple: <b>starts</b>.'),
+ _G('When the guests came, Mum ___ the cake already.','BAKE','had baked','Сначала испекла, потом пришли гости → <b>had baked</b>.'),
+ _G('I think it ___ tomorrow — look at those clouds.','RAIN','will rain','Предсказание о будущем → <b>will rain</b>.'),
+ _G('My brother ___ his phone at school yesterday.','LEAVE','left','yesterday → leave – <b>left</b> – left.'),
+ _G('Mary ___ to music right now, so she can’t hear you.','LISTEN','is listening','right now → <b>is listening</b>.'),
+ _G('He told me he ___ his homework the next day.','DO','would do','told + the next day → будущее в прошлом: <b>would do</b>.')
+]);
+const BANK_PASSIVE=Q_PASSIVE.map(x=>({...x,k:'gram'})).concat([
+ _G('English ___ all over the world.','SPEAK','is spoken','Язык не говорит сам → пассив, факт → <b>is spoken</b>.'),
+ _G('This bridge ___ in 1890.','BUILD','was built','Мост построили, in 1890 → <b>was built</b>.'),
+ _G('The Harry Potter books ___ into more than 80 languages.','TRANSLATE','have been translated','Результат к сегодняшнему дню → Present Perfect Passive: <b>have been translated</b>.'),
+ _G('Our classroom ___ every evening.','CLEAN','is cleaned','Класс убирают регулярно → <b>is cleaned</b>.'),
+ _G('The thief ___ by the police yesterday.','CATCH','was caught','by the police — явный пассив; catch – caught – <b>caught</b>: <b>was caught</b>.'),
+ _G('The results of the test ___ tomorrow.','ANNOUNCE','will be announced','tomorrow + результаты объявят → <b>will be announced</b>.'),
+ _G('A new school ___ in our street at the moment.','BUILD','is being built','at the moment + пассив → <b>is being built</b>.'),
+ _G('The cake ___ by my grandmother.','MAKE','was made','by my grandmother → пассив: <b>was made</b>.'),
+ _G('Mobile phones must ___ off during the exam.','SWITCH','be switched','После must → be + V3: <b>be switched</b>.'),
+ _G('These pictures ___ by a famous artist many years ago.','PAINT','were painted','ago + картины (мн. ч.) → <b>were painted</b>.'),
+ _G('The letters ___ yet.','NOT SEND','haven’t been sent|have not been sent|haven\'t been sent','yet + пассив → <b>haven’t been sent</b>.'),
+ _G('When we arrived at the cinema, all the tickets ___.','SELL','had been sold','Билеты продали <b>до</b> нашего прихода → <b>had been sold</b>.'),
+ _G('The Olympic Games ___ every four years.','HOLD','are held','Игры проводят регулярно; hold – held – <b>held</b> → <b>are held</b>.'),
+ _G('The windows ___ last week.','WASH','were washed','last week + windows → <b>were washed</b>.'),
+ _G('The new film ___ by millions of people since it came out.','WATCH','has been watched','since + пассив → <b>has been watched</b>.'),
+ _G('My bike ___ last night.','STEAL','was stolen','steal – stole – <b>stolen</b> → <b>was stolen</b>.'),
+ _G('The pyramids ___ thousands of years ago.','BUILD','were built','ago + pyramids → <b>were built</b>.'),
+ _G('The homework must ___ by Friday.','DO','be done','must + be + V3 → <b>be done</b>.'),
+ _G('This song ___ on the radio every day now.','PLAY','is played','Регулярно + пассив → <b>is played</b>.'),
+ _G('Paper ___ from wood.','MAKE','is made','Факт + пассив → <b>is made</b>.'),
+ _G('If it ___ tomorrow, we will stay at home.','RAIN','rains','После if о будущем — Present Simple: <b>rains</b>. Никакого will!'),
+ _G('If you heat ice, it ___.','MELT','melts','Нулевой тип — закон природы: <b>melts</b>.'),
+ _G('If I ___ a million dollars, I would travel around the world.','HAVE','had','would travel → второй тип, после if — Past: <b>had</b>.'),
+ _G('If I were you, I ___ to the doctor.','GO','would go','If I were you → совет, второй тип: <b>would go</b>.'),
+ _G('I wish I ___ more free time.','HAVE','had','I wish о настоящем → Past: <b>had</b>.'),
+ _G('If she ___ hard, she will pass the exam.','WORK','works','will pass → первый тип, после if — Present: <b>works</b>.'),
+ _G('We ___ the match if it snows.','NOT PLAY','won’t play|will not play|won\'t play','Первый тип: главная часть — will: <b>won’t play</b>.'),
+ _G('I wish my best friend ___ here now.','BE','were|was','I wish + сейчас → <b>were</b> (was тоже засчитывают).'),
+ _G('If he ___ the answer, he would tell us.','KNOW','knew','would tell → второй тип: <b>knew</b>.'),
+ _G('You will miss the bus if you ___.','NOT HURRY','don’t hurry|do not hurry|don\'t hurry','if + первый тип → Present: <b>don’t hurry</b>.'),
+ _G('If I ___ taller, I would play basketball.','BE','were|was','Второй тип → <b>were</b>.'),
+ _G('What would you do if you ___ a wallet in the street?','FIND','found','would do → второй тип: find – <b>found</b>.'),
+ _G('I wish I ___ swim — everybody is in the pool except me.','CAN','could','I wish + can → <b>could</b>.'),
+ _G('When he ___ to Moscow next month, he will visit the Kremlin.','COME','comes','После when о будущем — Present: <b>comes</b>.'),
+ _G('If you ___ me, I will help you.','ASK','ask','Первый тип с you — форма та же: <b>ask</b>. Да, иногда слово не меняется!')
+]);
+const BANK_FORMS=Q_FORMS.map(x=>({...x,k:'gram'})).concat([
+ _G('Moscow is ___ than St Petersburg.','BIG','bigger','than → сравнительная; короткое слово, удваиваем g: <b>bigger</b>.'),
+ _G('This is ___ book I have ever read.','INTERESTING','the most interesting','I have ever read → превосходная, длинное слово: <b>the most interesting</b>.'),
+ _G('Today is ___ day of the year.','HOT','the hottest','of the year → превосходная, удвоение t: <b>the hottest</b>.'),
+ _G('My sister is two years ___ than me.','YOUNG','younger','than → <b>younger</b>.'),
+ _G('Elephants are ___ than horses.','HEAVY','heavier','y → i + er: <b>heavier</b>.'),
+ _G('Who is ___ student in your class?','CLEVER','the cleverest|the most clever','in your class → превосходная: <b>the cleverest</b>.'),
+ _G('This exercise is ___ than the previous one.','DIFFICULT','more difficult','Длинное слово + than → <b>more difficult</b>.'),
+ _G('He is ___ player in our team.','GOOD','the best','good – better – <b>the best</b>.'),
+ _G('Your mark is ___ than mine.','BAD','worse','bad – <b>worse</b> – the worst.'),
+ _G('Mount Everest is ___ mountain in the world.','HIGH','the highest','in the world → <b>the highest</b>.'),
+ _G('Can you speak a little ___? I can’t hear you.','LOUD','louder','a little + сравнительная → <b>louder</b>.'),
+ _G('This summer was ___ than the last one.','WET','wetter','than + удвоение t: <b>wetter</b>.'),
+ _G('Look at those birds! Can you see ___?','THEY','them','После глагола see → объектный падеж: <b>them</b>.'),
+ _G('This is my pen, and that one is ___.','YOU','yours','Без существительного после → <b>yours</b> (без апострофа!).'),
+ _G('Tom hurt ___ when he was playing football.','HE','himself','Ушиб сам себя → возвратное: <b>himself</b>.'),
+ _G('Our neighbours are nice. ___ house is next to ours.','THEY','Their|their','Перед существительным house → притяжательное: <b>Their</b>.'),
+ _G('Can you help ___ with this heavy bag, please?','I','me','После help → объектный: <b>me</b>.'),
+ _G('The dog is wagging ___ tail.','IT','its','Притяжательное от it → <b>its</b> (it’s = it is!).'),
+ _G('We built the treehouse all by ___.','WE','ourselves','by + сами → <b>ourselves</b>.'),
+ _G('Is this Kate’s phone? — Yes, it’s ___.','SHE','hers','В конце, без существительного → <b>hers</b>.'),
+ _G('Granny called ___ and asked us to come for dinner.','WE','us','После called → <b>us</b>.'),
+ _G('___ friends are coming to the party tonight.','I','My|my','Перед существительным → <b>My</b>.'),
+ _G('The girls looked at ___ in the mirror.','THEY','themselves','Сами на себя → <b>themselves</b>.'),
+ _G('December is the ___ month of the year.','TWELVE','twelfth','Порядковое: twelve → <b>twelfth</b> (ve → f!).'),
+ _G('My brother is in the ___ form.','NINE','ninth','nine → <b>ninth</b> (без e!).'),
+ _G('We live on the ___ floor.','THREE','third','three → <b>third</b>.'),
+ _G('It was her ___ birthday, and she invited all her friends.','TWENTY','twentieth','twenty → <b>twentieth</b> (y → ie).'),
+ _G('This is the ___ time I’ve been to Kazan.','FIVE','fifth','five → <b>fifth</b> (ve → f).'),
+ _G('Our office is on the ___ floor of a tall building.','FORTY','fortieth','forty → <b>fortieth</b> (без u, y → ie).'),
+ _G('The ___ lesson starts at ten.','TWO','second','two → <b>second</b>.'),
+ _G('There are three ___ in my family.','CHILD','children','child → <b>children</b> — неправильное множественное.'),
+ _G('Many ___ were walking in the park.','PERSON','people','person → <b>people</b>.'),
+ _G('I brush my ___ twice a day.','TOOTH','teeth','tooth → <b>teeth</b>.'),
+ _G('Cats like catching ___.','MOUSE','mice','mouse → <b>mice</b>.'),
+ _G('In autumn the ___ turn yellow and red.','LEAF','leaves','f → ves: <b>leaves</b>.'),
+ _G('Put the ___ on the table, please.','KNIFE','knives','fe → ves: <b>knives</b>.'),
+ _G('The ___ in the zoo were sleeping.','WOLF','wolves','f → ves: <b>wolves</b>.'),
+ _G('Three ___ were waiting at the bus stop.','WOMAN','women','woman → <b>women</b>.'),
+ _G('We bought some ___ and carrots at the market.','TOMATO','tomatoes','o → oes: <b>tomatoes</b> (как potatoes, heroes).'),
+ _G('Both ___ are full of toys.','BOX','boxes','x → es: <b>boxes</b>.'),
+ _G('My ___ are cold after the long walk.','FOOT','feet','foot → <b>feet</b>.'),
+ _G('There are many ___ in our city.','LIBRARY','libraries','согласная + y → ies: <b>libraries</b>.')
+]);
+const BANK_WF=Q_WF.map(x=>({...x,k:'wf'})).concat([
+ _W('Thank you for your ___ advice!','USE','useful','Перед существительным advice → прилагательное: use + ful = <b>useful</b>.'),
+ _W('The old dog was ___ and couldn’t find its way home.','HELP','helpless','«беспомощный» → -less: <b>helpless</b>.'),
+ _W('Be ___ when you cross the road!','CARE','careful','be + прилагательное: <b>careful</b>.'),
+ _W('It was ___ of you to leave the door open.','CARE','careless','Негативный смысл → -less: <b>careless</b>.'),
+ _W('Pushkin is one of the most ___ Russian poets.','FAME','famous','fame → <b>famous</b> (e исчезает).'),
+ _W('Climbing without a rope is very ___.','DANGER','dangerous','very + прилагательное: <b>dangerous</b>.'),
+ _W('We had a ___ holiday by the sea.','WONDER','wonderful','Перед holiday → <b>wonderful</b>.'),
+ _W('Borscht and pelmeni are ___ Russian dishes.','TRADITION','traditional','Перед dishes → <b>traditional</b>.'),
+ _W('He is a very ___ boy: he draws, writes songs and makes films.','CREATE','creative','create → <b>creative</b> (e исчезает).'),
+ _W('This sofa is very ___.','COMFORT','comfortable','comfort + able = <b>comfortable</b>.'),
+ _W('The weather was ___ and we spent the day on the beach.','SUN','sunny','sun → <b>sunny</b> (удвоение n!).'),
+ _W('It was a ___ day: it rained all the time.','RAIN','rainy','rain + y = <b>rainy</b>.'),
+ _W('The film was so ___ that I fell asleep.','BORE','boring','Фильм вызывает скуку → -ing: <b>boring</b>.'),
+ _W('I was ___ when I saw my results — they were great!','SURPRISE','surprised','Я испытываю чувство → -ed: <b>surprised</b>.'),
+ _W('The news about the trip was really ___.','EXCITE','exciting','Новость вызывает чувство → -ing: <b>exciting</b>.'),
+ _W('She is ___ in modern art.','INTEREST','interested','be interested in → <b>interested</b>.'),
+ _W('My brother loves ___ experiments.','SCIENCE','scientific','Перед experiments → прилагательное: <b>scientific</b>.'),
+ _W('Sitting at the computer all day is ___ for your eyes.','HARM','harmful','harm + ful = <b>harmful</b>.'),
+ _W('Our trip to Kazan was ___.','FORGET','unforgettable','un + forget + t + able = <b>unforgettable</b> (удвоение t!).'),
+ _W('Eat more fruit and vegetables — they are ___.','HEALTH','healthy','health + y = <b>healthy</b>.'),
+ _W('The parrot was very ___ and repeated every word.','TALK','talkative','talk + ative = <b>talkative</b>.'),
+ _W('He felt ___ after the long journey.','TIRE','tired','Чувство → -ed: <b>tired</b>.'),
+ _W('She got ___ marks for all her tests.','EXCELLENCE','excellent','Перед marks → <b>excellent</b>.'),
+ _W('Swimming in this dirty lake is ___.','HEALTH','unhealthy','Негатив → un + healthy = <b>unhealthy</b>.'),
+ _W('The waiter was ___ and didn’t even say hello.','POLITE','impolite','Не поздоровался → <b>impolite</b>.'),
+ _W('This task is ___ — nobody can do it.','POSSIBLE','impossible','Перед p → im-: <b>impossible</b>.'),
+ _W('Don’t be so ___! Wait for your turn.','PATIENT','impatient','Перед p → im-: <b>impatient</b>.'),
+ _W('The story he told us was ___: nobody believed it.','BELIEVE','unbelievable','un + believ + able = <b>unbelievable</b> (e исчезает).'),
+ _W('Leaving a small child alone is ___.','RESPONSIBLE','irresponsible','Перед r → ir-: <b>irresponsible</b>.'),
+ _W('It is ___ to park here — you’ll get a fine.','LEGAL','illegal','Перед l → il-: <b>illegal</b>.'),
+ _W('The bus was late, which was very ___ for us.','CONVENIENT','inconvenient','in + convenient = <b>inconvenient</b>.'),
+ _W('Copying from a classmate is ___.','HONEST','dishonest','dis + honest = <b>dishonest</b>.'),
+ _W('Some ___ verbs are hard to remember.','REGULAR','irregular','Перед r → ir-: <b>irregular</b>.'),
+ _W('Our hotel room was ___ and dark.','COMFORT','uncomfortable','«и тёмный» — негатив → <b>uncomfortable</b>.'),
+ _W('The ___ of the telephone changed the world.','INVENT','invention','The … of → существительное: <b>invention</b>.'),
+ _W('Thank you for the ___ to your party!','INVITE','invitation','the … to → существительное: <b>invitation</b>.'),
+ _W('We had a long ___ about the film.','DISCUSS','discussion','a long … → <b>discussion</b>.'),
+ _W('The ___ of Russia is about 146 million people.','POPULATE','population','<b>population</b> — население.'),
+ _W('Air ___ is a serious problem in big cities.','POLLUTE','pollution','<b>pollution</b> — загрязнение.'),
+ _W('The ___ of the bridge took two years.','CONSTRUCT','construction','The … of → <b>construction</b>.'),
+ _W('I need more ___ about the course.','INFORM','information','more … → <b>information</b> (неисчисляемое, без -s!).'),
+ _W('Our school library has a big ___ of old books.','COLLECT','collection','a big … of → <b>collection</b>.'),
+ _W('He has a great ___ — he can make up any story.','IMAGINE','imagination','a great … → <b>imagination</b> (e исчезает).'),
+ _W('Friends need ___ and support.','UNDERSTAND','understanding','<b>understanding</b> — понимание.'),
+ _W('There is a big ___ between these two pictures.','DIFFER','difference','a big … → <b>difference</b>.'),
+ _W('Her ___ in the school concert was brilliant.','PERFORM','performance','Her … → <b>performance</b>.'),
+ _W('The ___ of the new shopping centre is next week.','OPEN','opening','The … of → <b>opening</b>.'),
+ _W('We waited for the ___ of the train for an hour.','ARRIVE','arrival','the … of → <b>arrival</b>.'),
+ _W('Their ___ lasted fifty years.','MARRY','marriage','y → i: <b>marriage</b>.'),
+ _W('Thank you for your ___ — I feel much better now.','KIND','kindness','your … → <b>kindness</b>.'),
+ _W('Money can’t buy ___.','HAPPY','happiness','y → i + ness: <b>happiness</b>.'),
+ _W('The ___ of the river here is about two metres.','DEEP','depth','deep → <b>depth</b>.'),
+ _W('What is the ___ of this table?','LONG','length','long → <b>length</b>.'),
+ _W('The firefighter showed great ___ when he saved the child.','BRAVE','bravery','great … → <b>bravery</b>.'),
+ _W('Teenagers want more ___ from their parents.','FREE','freedom','free + dom = <b>freedom</b>.'),
+ _W('Our ___ started in kindergarten.','FRIEND','friendship','<b>friendship</b> — дружба.'),
+ _W('His ___ to leave school surprised everyone.','DECIDE','decision','His … → <b>decision</b> (d → s!).'),
+ _W('Tourists admire the ___ of the old town.','BEAUTIFUL','beauty','the … of → существительное: <b>beauty</b>.'),
+ _W('Good ___ is important for a successful career.','EDUCATE','education','<b>education</b>.'),
+ _W('There is a strong ___ between sport and health.','CONNECT','connection','a strong … → <b>connection</b>.'),
+ _W('Her ___ changed a lot after she cut her hair.','APPEAR','appearance','Her … → <b>appearance</b> — внешность.'),
+ _W('My little brother is afraid of the ___.','DARK','darkness','the … → <b>darkness</b>.'),
+ _W('His ___ to learn Chinese impressed us.','DETERMINE','determination','His … → <b>determination</b>.'),
+ _W('The project was a great ___.','SUCCEED','success','a great … → <b>success</b>.'),
+ _W('My uncle is a famous ___.','SCIENCE','scientist','Профессия → <b>scientist</b>.'),
+ _W('The ___ was angry because the actors forgot their lines.','DIRECT','director','Человек → -or: <b>director</b>.'),
+ _W('My dream is to become an ___.','ACT','actor','an … → профессия: <b>actor</b>.'),
+ _W('She works as a ___ in a big company.','MANAGE','manager','<b>manager</b>.'),
+ _W('The bus ___ asked us to show our tickets.','DRIVE','driver','<b>driver</b> (e исчезает).'),
+ _W('There were many ___ in the museum.','VISIT','visitors','many → мн. число: <b>visitors</b>.'),
+ _W('He wants to be a professional ___.','MUSIC','musician','music + ian = <b>musician</b>.'),
+ _W('The ___ of the competition got a gold medal.','WIN','winner','Удвоение n: <b>winner</b>.'),
+ _W('Several ___ come to our town every summer.','TOUR','tourists','Several → мн. ч.: <b>tourists</b>.'),
+ _W('The ___ of this picture is unknown.','ART','artist','<b>artist</b>.'),
+ _W('Alexander Bell was the ___ of the telephone.','INVENT','inventor','Человек → -or: <b>inventor</b>.'),
+ _W('Ten ___ took part in the race.','RUN','runners','Удвоение n + мн. ч.: <b>runners</b>.'),
+ _W('The ___ helped me find a book.','LIBRARY','librarian','<b>librarian</b>.'),
+ _W('She sings ___.','BEAUTIFUL','beautifully','Как поёт? → наречие: <b>beautifully</b>.'),
+ _W('Read the text ___ before you answer.','CAREFUL','carefully','Как читать? → <b>carefully</b>.'),
+ _W('___, we found a taxi and got home dry.','LUCK','Luckily|luckily','В начале предложения, «к счастью» → <b>Luckily</b>.'),
+ _W('He answered all the questions ___.','CORRECT','correctly','Как ответил? → <b>correctly</b>.'),
+ _W('The test was ___ easy.','SURPRISE','surprisingly','Перед прилагательным easy → наречие: <b>surprisingly</b>.'),
+ _W('She speaks English ___.','FLUENT','fluently','<b>fluently</b> — бегло.'),
+ _W('The children played ___ in the garden.','HAPPY','happily','y → i + ly: <b>happily</b>.'),
+ _W('Drive ___! The road is icy.','SLOW','slowly','<b>slowly</b>.'),
+ _W('___, I couldn’t come to your party because I was ill.','FORTUNE','Unfortunately|unfortunately','Плохая новость → un + fortunate + ly = <b>Unfortunately</b>.'),
+ _W('He ___ forgot about the meeting.','COMPLETE','completely','Перед глаголом → наречие: <b>completely</b>.'),
+ _W('The weather changed ___.','SUDDEN','suddenly','<b>suddenly</b>.'),
+ _W('The team played ___ and lost the match.','SUCCESS','unsuccessfully','Проиграли → un + success + ful + ly = <b>unsuccessfully</b>.'),
+ _W('He did the task ___, so he got a good mark.','EASY','easily','y → i + ly: <b>easily</b>.'),
+ _W('It was ___ hot in July.','EXTREME','extremely','Перед hot → наречие: <b>extremely</b>.'),
+ _W('The trip was ___ organised.','PERFECT','perfectly','Перед organised → <b>perfectly</b>.'),
+ _W('They want to ___ the old road.','WIDE','widen','to + глагол: <b>widen</b>.'),
+ _W('Exercise can ___ your muscles.','STRONG','strengthen','can + глагол: strong → strength → <b>strengthen</b>.'),
+ _W('Parents should ___ their children to read.','COURAGE','encourage','should + глагол: <b>encourage</b>.'),
+ _W('I ___ with you: this film is boring.','AGREE','disagree','По смыслу не согласен → <b>disagree</b>.'),
+ _W('The magician made the rabbit ___.','APPEAR','disappear','Фокус: кролик исчез → <b>disappear</b>.'),
+ _W('Sorry, I ___ your question. Can you repeat it?','UNDERSTAND','misunderstood','Прошлое + «неправильно понял» → <b>misunderstood</b>.'),
+ _W('Can you ___ the instructions? They are too difficult.','SIMPLE','simplify','can + глагол: <b>simplify</b>.'),
+ _W('I need to ___ this photo — it’s too small.','LARGE','enlarge','to + глагол: <b>enlarge</b>.'),
+ _W('The film had an ___ ending.','EXPECT','unexpected','an … ending → прилагательное с отрицанием: <b>unexpected</b>.'),
+ _W('Our guide was very ___ and told us many facts.','KNOWLEDGE','knowledgeable','<b>knowledgeable</b> — знающий.'),
+ _W('We were ___ when our team won the cup.','DELIGHT','delighted','Чувство → -ed: <b>delighted</b>.'),
+ _W('The museum has an ___ collection of paintings.','IMPRESS','impressive','an … collection → <b>impressive</b>.'),
+ _W('The heat was ___, so we stayed inside.','BEAR','unbearable','un + bear + able = <b>unbearable</b>.'),
+ _W('He is ___ about his future and wants to be a pilot.','OPTIMISM','optimistic','<b>optimistic</b>.'),
+ _W('The ___ boy didn’t want to share his sweets.','SELF','selfish','<b>selfish</b> — эгоистичный.'),
+ _W('Pandas are an ___ species.','DANGER','endangered','en + danger + ed = <b>endangered</b> — исчезающий.'),
+ _W('My grandad tells ___ stories about his childhood.','FASCINATE','fascinating','Истории вызывают интерес → -ing: <b>fascinating</b>.'),
+ _W('She is very ___: she always tells the truth.','HONESTY','honest','be + прилагательное: <b>honest</b>.'),
+ _W('Thank you for your ___ — the party was great!','HOSPITABLE','hospitality','your … → существительное: <b>hospitality</b> — гостеприимство.'),
+ _W('The ___ of the city was badly damaged during the war.','CENTRAL','centre|center','the … of the city → существительное: <b>centre</b>.'),
+ _W('She is a ___ dancer and has won many prizes.','TALENT','talented','Перед dancer → <b>talented</b>.'),
+ _W('Our town is ___ for its old churches.','FAME','famous','be famous for → <b>famous</b>.'),
+ _W('I’m ___ grateful for your help.','DEEP','deeply','Перед прилагательным → наречие: <b>deeply</b>.')
+]);
+const BANK_ALLG=BANK_TENSES.concat(BANK_PASSIVE,BANK_FORMS);
+
+
+/* ================= TEFI v8: tips, lifehacks, facts by section ================= */
+const TIPS_ADD={
+ intro:['Ставь цель на неделю, а не на год: «выучить 30 слов по теме Школа» звучит выполнимо.','Решай задания утром на свежую голову — память работает лучше.','Проговаривай правило вслух своими словами — если можешь объяснить, значит понял.','Чередуй разделы: день грамматики, день аудирования, день письма.','Отмечай в трекере каждый день занятий — цепочка галочек мотивирует не прерываться.','Перед сном повтори 10 слов: во сне мозг закрепляет то, что ты учил вечером.','Не учи с телефоном в руке: уведомления съедают половину внимания.','Раз в две недели решай целый вариант и сравнивай баллы.'],
+ l:['Перед записью у тебя есть время — прочитай задания и подчеркни ключевые слова.','Слушай всё до конца: ответ часто звучит в последней фразе.','Ищи синонимы, а не те же слова: in the morning = early, happy = pleased.','Не паникуй, если не понял одно слово — смысл можно понять по остальным.','В первый раз отвечай, во второй — проверяй сомнительные ответы.','Тренируй слух подкастами для подростков: 10 минут в день дают больше, чем час раз в неделю.','В заданиях 1–4 сначала пойми, ГДЕ происходит диалог — это подсказывает ответ.','Если сомневаешься между двумя вариантами, выбери тот, что перефразирует запись.'],
+ r:['В задании 12 сначала читай вопросы, потом ищи ответ в текстах — не наоборот.','Один вопрос в задании 12 лишний: если вопрос не подходит ни к одному тексту, это он.','Not stated выбирай, только если в тексте вообще нет такой информации.','False — когда текст говорит противоположное. Ищи слова not, never, only, instead.','Не отвечай «по жизни» — отвечай только по тексту, даже если знаешь больше.','Подчёркивай в тексте место, где нашёл ответ, — так легче проверять.','Числа и даты — любимые ловушки: проверяй каждую цифру в утверждении.','Если не понял слово, пропусти его и читай дальше — часто его объясняют рядом.'],
+ g:['Перед ответом найди подлежащее: от него зависит is/are, has/have, -s.','Ищи маркеры времени: yesterday, since, already, by the time, now.','Спроси себя: подлежащее делает действие или над ним делают? Во втором случае нужен пассив.','После if и when о будущем не ставим will — это частая ловушка ОГЭ.','Проверяй неправильные глаголы по таблице — одна буква = 0 баллов.','Ответ может быть из 2–3 слов: has been built, had already left.','Перечитай всё предложение с ответом — звучит ли оно естественно?','Не пиши лишние слова, которые уже есть в предложении.'],
+ wf:['Сначала часть речи: после артикля — существительное, перед существительным — прилагательное, после глагола — наречие.','Ищи сигналы отрицания: but, however, unfortunately — значит, нужна приставка un-, in-, dis-.','Проверь число: many, several, a lot of → существительное во множественном числе.','Профессии и люди: -er, -or, -ist, -ian.','Чувства: -ed (я чувствую), -ing (вызывает чувство).','Смотри на e в конце: create → creative, но care → careful.','Иногда нужно изменить слово дважды: un + comfort + able.','Учи слова семьями: help → helpful, helpless, helper.'],
+ w:['Письмо — 100–120 слов. Меньше 90 — 0 баллов за всё письмо!','Отвечай на ВСЕ три вопроса друга — это главный критерий.','Пиши адрес и дату? Нет — в ОГЭ электронное письмо без адреса и даты.','Каждый ответ — 1–2 предложения: ответ + пояснение.','Заканчивай фразой о будущих контактах: Write back soon!','Проверь знаки препинания: запятая после обращения и после Best wishes.','Используй связки: because, so, also, but — они поднимают балл.','Не пиши «Hello, my dear friend!» — достаточно Hi, Mary!'],
+ s:['Читая вслух, делай паузы на запятых и точках — это критерий оценки.','В интервью отвечай полными предложениями, 2–3 предложения на вопрос.','В монологе раскрой все пункты плана — за каждый пропуск снимают баллы.','Говори медленно и чётко: экзаменатору важна понятность, а не скорость.','Если забыл слово, замени его описанием: a thing for cutting = knife.','Тренируй монолог с таймером: 2 минуты пролетают быстро.','Запиши себя на телефон и переслушай — так видны ошибки.','Улыбайся: это помогает расслабиться и говорить свободнее.'],
+ t:['Начинай с заданий, в которых уверен, — это экономит время.','Не оставляй пустых ответов: шанс угадать всегда лучше нуля.','Перенеси ответы в бланк аккуратно, буква в букву.','Оставь 10 минут на проверку бланка.','Пей воду и не забудь позавтракать — мозгу нужна энергия.']
+};
+const HACKS={
+ intro:['<b>Интервальные повторения:</b> повтори слово через 1 день, 3 дня, 7 дней и 14 дней — так оно уходит в долговременную память.','<b>Метод стикеров:</b> подпиши предметы в комнате по-английски: mirror, wardrobe, desk. Каждый взгляд — мини-повторение.','<b>Учи 7 ± 2:</b> за один раз мозг легко запоминает 5–9 новых слов. Больше — уже перегруз.','<b>Говори с собой:</b> комментируй по-английски, что делаешь: I’m making tea. I’m opening the window.','<b>Флешкарты:</b> слово с одной стороны, пример с другой. Сортируй на «знаю» и «не знаю», повторяй только вторые.','<b>Правило 20 минут:</b> 20 минут занятий + 5 минут отдыха работают лучше, чем час без перерыва.','<b>Учи перед сном:</b> слова, выученные вечером, запоминаются лучше — мозг закрепляет их во сне.'],
+ topics:['<b>Ассоциации:</b> cousin — «кузен», relative — «родня, которая relate — связана с тобой».','<b>Смешная картинка:</b> чтобы запомнить stubborn (упрямый), представь упрямого «столба-барана».','<b>Слова-пары:</b> учи противоположности вместе: generous / mean, polite / rude, brave / coward.','<b>Своя история:</b> составь 3 предложения о себе с новыми словами темы — так они станут «твоими».','<b>Цветовые группы:</b> выделяй существительные одним цветом, глаголы — другим, выражения — третьим.','<b>Играй каждый день:</b> одна игра «Блиц» в день по теме = 50+ повторений слов за минуту.'],
+ l:['<b>Тень (shadowing):</b> включи короткую запись и повторяй за диктором с задержкой в секунду — так ухо привыкает к темпу.','<b>Сериалы с субтитрами:</b> сначала с английскими субтитрами, потом без. Одна серия в день — мощная тренировка.','<b>Диктант:</b> послушай фразу из 5–7 слов и запиши её. Ошибки покажут, какие звуки ты не слышишь.','<b>Слова-перефразы:</b> собирай пары «в задании — в записи»: buy = get, start = begin, big = huge.'],
+ r:['<b>Читай с вопросом в голове:</b> перед текстом подумай, что хочешь узнать. Так глаза сами «цепляют» нужное.','<b>Сканирование:</b> ищи в тексте ключевые слова, имена, числа — не читая каждое слово.','<b>Метод «одного абзаца»:</b> после каждого абзаца скажи одним предложением, о чём он.','<b>Читай понемногу:</b> одна короткая статья в день на английском лучше, чем книга раз в год.'],
+ g:['<b>Времена как линия:</b> нарисуй ось времени: Past ← Now → Future. Past Perfect — точка ещё левее прошлого.','<b>Present Perfect = «результат на руках»:</b> I have lost my keys — ключей нет сейчас.','<b>Пассив = «над ним делают»:</b> The house was built — дом не строил сам себя.','<b>Неправильные глаголы группами:</b> учи по звучанию: sing–sang–sung, ring–rang–rung, drink–drank–drunk.','<b>If + will = нельзя:</b> запомни фразу «Если — без will!»: If it rains, we will stay.','<b>Числа:</b> twelve → twelfth, five → fifth, nine → ninth — «ve превращается в f, а e у nine исчезает».','<b>Its или it’s:</b> если можно заменить на it is — ставь апостроф. Если нет — its.','<b>Множественное -f:</b> leaf, wolf, knife, wife, half, shelf → ves. Запомни фразой: «Волк с ножом съел полку листьев».','<b>The best / the worst:</b> good, bad, far — три «бунтаря» в степенях сравнения.','<b>Местоимения-«хозяева»:</b> mine, yours, hers, ours, theirs — никогда без апострофа!'],
+ wf:['<b>Словообразовательная карта:</b> нарисуй слово в центре и стрелки: care → careful, careless, carefully, caring.','<b>Суффиксы людей «ЕР-ОР-ИСТ-ИАН»:</b> teacher, actor, artist, musician — повторяй как считалочку.','<b>-less = без:</b> homeless (без дома), helpless (без помощи), careless (без заботы).','<b>Отрицательные приставки по первой букве:</b> im- перед p, b, m; il- перед l; ir- перед r. Всё остальное — чаще un- или in-.','<b>Чувство -ED, причина -ING:</b> I am bored, because the film is boring.','<b>Двойное изменение:</b> сначала приставка, потом суффикс: un → comfort → able.'],
+ w:['<b>Скелет письма:</b> Hi, … → Thanks for your letter → ответы → вопросы → Write back soon → Best wishes, Name. Запомни 6 шагов.','<b>Шаблон ответа:</b> «ответ + потому что + пример» — так каждый ответ получается развёрнутым.','<b>Считай быстро:</b> одна строка в бланке ≈ 10 слов. 10–12 строк = норма.'],
+ s:['<b>Монолог по пальцам:</b> загибай пальцы на каждом пункте плана — ни один не забудешь.','<b>Фразы-спасатели:</b> Well, let me think… / As far as I know… — дают секунды на раздумье.','<b>Читай вслух каждый день:</b> одну страницу текста. Через месяц чтение станет плавным.'],
+ t:['<b>Метод «двух проходов»:</b> сначала реши всё, что знаешь, потом возвращайся к сложному.','<b>Тетрадь ошибок:</b> перед экзаменом прочитай её — это лучший конспект именно для тебя.']
+};
+const FACTS_SEC={
+ intro:['В английском около 170 000 слов в активном употреблении, но для ОГЭ хватит примерно 2000–2500.','Английский — официальный язык почти 60 стран мира.','Самое частое слово английского языка — <span class="en">the</span>.','Буква <span class="en">e</span> — самая частая в английских текстах, а <span class="en">q</span> — одна из самых редких.','Предложение <span class="en">The quick brown fox jumps over the lazy dog</span> содержит все буквы алфавита.','Слово <span class="en">alphabet</span> произошло от первых букв греческого: альфа и бета.','В английском нет буквы «ё», зато есть буква <span class="en">w</span> — «двойная u»: double u.','Шекспир придумал около 1700 слов, например <span class="en">bedroom, lonely</span> и <span class="en">eyeball</span>.'],
+ topics:['<span class="en">breakfast</span> = break + fast, «прервать пост». Завтрак «прерывает» ночной голод!','<span class="en">goodbye</span> появилось из старой фразы «God be with you».','<span class="en">salary</span> (зарплата) — от латинского sal, «соль»: римским солдатам платили солью.','<span class="en">sandwich</span> назван в честь графа Сэндвича, который ел, не отрываясь от карт.','<span class="en">nice</span> когда-то значило «глупый», а теперь — «приятный».','<span class="en">sibling</span> — одно слово для «брат или сестра», в русском такого нет.','Британцы говорят <span class="en">holiday</span>, американцы — <span class="en">vacation</span>.','<span class="en">pupil</span> — это и «ученик», и «зрачок».','<span class="en">jeans</span> названы в честь итальянского города Генуя (Genes).','<span class="en">quarantine</span> — от итальянского quaranta giorni, «сорок дней».','<span class="en">robot</span> — чешское слово, его придумал писатель Карел Чапек.','<span class="en">ketchup</span> пришёл из китайского диалекта — так называли рыбный соус.'],
+ l:['Носители английского говорят в среднем 150 слов в минуту — на экзамене дикторы говорят чуть медленнее.','Британский и американский акценты отличаются: car британцы произносят без «р» в конце.','Мозг распознаёт знакомое слово примерно за 0,2 секунды.','В английском около 44 звуков, а букв всего 26.','Слово <span class="en">OK</span> — одно из самых узнаваемых в мире, его понимают почти везде.','В Великобритании десятки акцентов: в Ливерпуле, Глазго и Лондоне говорят очень по-разному.'],
+ r:['Средний подросток читает 200–250 слов в минуту на родном языке.','Самая длинная книга на английском без буквы e — роман «Gadsby» (50 000 слов!).','В Великобритании более 3000 публичных библиотек.','Слово <span class="en">library</span> произошло от латинского liber — «книга».','«Гарри Поттер» переведён более чем на 80 языков.','Первая английская газета вышла в 1621 году.'],
+ g:['<span class="en">Went</span> когда-то было прошедшим временем совсем другого глагола — wend («идти»).','Самая короткая полная фраза в английском — <span class="en">I am.</span>','В английском нет будущего времени в форме глагола — will это отдельное слово.','<span class="en">Fish</span> и <span class="en">sheep</span> не меняются во множественном числе.','Слово <span class="en">news</span> выглядит как множественное, но с ним ставят is: The news is good.','В староанглийском у существительных был род, как в русском.','Неправильных глаголов в английском около 200, но часто употребляют около 100.'],
+ wf:['Из одного корня получается целая семья: help → helper, helpful, helpless, helpfully.','Суффикс <span class="en">-ish</span> значит «примерно»: Let’s meet at sevenish — около семи.','Приставка <span class="en">un-</span> — самая частая отрицательная приставка в английском.','Слово <span class="en">unbelievable</span> состоит из трёх частей: un + believe + able.','<span class="en">-hood</span> значит состояние: childhood — детство, neighbourhood — соседство.','Самое длинное слово в словарях — pneumonoultramicroscopicsilicovolcanoconiosis, 45 букв.'],
+ w:['Первое электронное письмо отправили в 1971 году.','Каждый день в мире отправляют больше 300 миллиардов электронных писем.','Знак @ англичане называют at, а в разных странах — «собачка», «улитка» и даже «обезьянка».','P.S. — это латинское post scriptum, «после написанного».','Британцы часто подписывают письма друзьям Cheers! или Lots of love.'],
+ s:['Звуков [θ] и [ð] нет в русском — кончик языка должен выглянуть между зубами.','Скороговорка: <span class="en">She sells seashells by the seashore</span>. Попробуй трижды быстро!','В английском ударение может менять смысл: REcord (запись) и reCORD (записывать).','В слове <span class="en">Wednesday</span> буква d не читается.','В словах <span class="en">knife, know, knee</span> буква k не читается.','Улыбка во время речи реально меняет звучание голоса — он становится теплее.'],
+ t:['Учёные выяснили: короткий сон после занятий улучшает запоминание.','Волнение перед экзаменом — нормально: немного адреналина даже помогает сосредоточиться.','Глубокий вдох на 4 счёта и выдох на 6 успокаивает за минуту.']
+};
+
+
+/* ================= READING PRACTICE v8 ================= */
+const RX=[
+ {id:'rx1',q12:['How old is the lake?','What animal can only be found in Baikal?','How much does a trip to Baikal cost?','Why is the water so clear?','How do people cross the lake in winter?','What can visitors do on the shore in summer?','What dangers does the lake face today?'],
+ t12:[
+  ['A','Lake Baikal in Siberia is the oldest and deepest lake on Earth. Scientists believe it appeared about 25 million years ago, long before the first people lived on the planet. In some places its depth reaches 1,642 metres, and it holds about one fifth of all the fresh water on the surface of the Earth.',0],
+  ['B','The water of Baikal is famous all over the world. You can look down from a boat and see stones on the bottom forty metres below. The reason is a tiny shrimp-like animal called epishura. Millions of them live in the lake and “clean” the water, eating small plants and bacteria.',3],
+  ['C','The symbol of the lake is the Baikal seal, or nerpa. It is one of the very few seals in the world that live in fresh water, and it lives nowhere else. Nobody knows for sure how the seals got here from the ocean, which is thousands of kilometres away.',1],
+  ['D','From January to April the lake is covered with thick ice. In some years it is more than a metre thick, so local people drive cars and even trucks across it from one village to another. Special roads on the ice are marked with signs, and they are checked every day.',4],
+  ['E','In summer, the shores of Baikal become a popular holiday place. Tourists go hiking along the Great Baikal Trail, swim in the cold water, go fishing and try smoked omul — a local fish. Many people stay in small wooden guest houses in the villages.',5],
+  ['F','Unfortunately, the lake is in danger. Rubbish left by tourists, new hotels built too close to the water and pollution from factories threaten its unique nature. Volunteers from all over Russia come every summer to clean the shores and help scientists protect the lake.',6]
+ ],extra:2,extraEx:'О ценах на поездку не говорится ни в одном тексте. Ловушка: текст E про туристов, но про стоимость там ни слова → вопрос <b>3 лишний</b>.',
+ tfTitle:'A Week at the Science Camp',
+ tf:'Last July, fifteen-year-old Dasha Volkova spent a week at a summer science camp near Novosibirsk. She had won a place there after taking part in a regional chemistry competition, although she had only come fourth. “I didn’t think I had any chance,” she remembers. “The letter of invitation came as a complete surprise.”<br><br>The camp was located in a pine forest, about forty kilometres from the city. There were sixty students from different parts of Siberia, and most of them had never met before. The organisers divided them into teams of five, and each team had to complete a research project by the end of the week. Dasha’s team chose to study the quality of water in local rivers.<br><br>Every morning began with a lecture given by a scientist from the university. Dasha admits that some of the lectures were too difficult for her at first. “They used a lot of special words, and I had to ask my teammates to explain them,” she says. In the afternoons the teams went out to collect samples. They walked along the rivers with special bottles and notebooks, and once they got caught in a heavy storm and came back completely wet.<br><br>The most exciting part was the work in the laboratory. For the first time in her life, Dasha used a real microscope and professional equipment. Her team discovered that the water in one small river was much dirtier than in the others. Later they found out that a farm upstream was the cause of the problem.<br><br>On the last day, all the teams presented their projects to the scientists and to each other. Dasha was very nervous because she had to speak in front of everybody, and she had never done it before. Her team did not win the first prize, but one of the professors said that their research was “useful for the whole region” and promised to send the results to the local authorities.<br><br>Now Dasha keeps in touch with her new friends through a group chat, and they are planning to meet at the camp again next summer. She has also decided what she wants to do after school. “I want to study ecology at university,” she says. “That week showed me that science is not just about books — it can really change things.”',
+ st:[
+  ['Dasha won the regional chemistry competition.',1,'Она заняла <span class="en">fourth</span> — четвёртое место, а не первое → <b>False</b>.'],
+  ['Most of the students at the camp did not know each other before.',0,'<span class="en">most of them had never met before</span> → <b>True</b>.'],
+  ['Dasha found all the lectures easy to understand.',1,'<span class="en">some of the lectures were too difficult for her at first</span> → <b>False</b>.'],
+  ['The teams travelled to the rivers by bus.',2,'Сказано только, что они <span class="en">walked along the rivers</span>, как добирались до рек — не сказано → <b>Not stated</b>.'],
+  ['Dasha had used a microscope at school before the camp.',1,'<span class="en">For the first time in her life, Dasha used a real microscope</span> → <b>False</b>.'],
+  ['Dasha’s team got the first prize for their project.',1,'<span class="en">Her team did not win the first prize</span> → <b>False</b>.'],
+  ['Dasha’s parents want her to become a chemist.',2,'О желании родителей в тексте ничего нет — Даша сама решила изучать экологию → <b>Not stated</b>.']
+ ]},
+ {id:'rx2',q12:['Who were the first people to drink chocolate?','When did Europeans first taste chocolate?','How do cocoa beans turn into chocolate?','Is chocolate good for your health?','Which country grows the most cocoa beans?','Why is Belgian chocolate so famous?','Where can you learn about the history of chocolate?'],
+ t12:[
+  ['A','More than three thousand years ago, the peoples of Central America made a bitter drink from cocoa beans, water and hot pepper. The Maya and later the Aztecs believed that cocoa was a gift from the gods. Cocoa beans were so valuable that they were even used as money.',0],
+  ['B','In the 16th century, Spanish travellers brought cocoa beans home from America. At first the drink was too bitter for Europeans, so they added sugar and honey. For about a hundred years hot chocolate was a secret luxury of the Spanish royal court, and only later did it spread to France and England.',1],
+  ['C','Making chocolate takes many steps. First, the beans are taken out of the fruit and left to ferment for several days. Then they are dried in the sun, roasted and broken into small pieces. After that, the pieces are ground into a thick paste, which is mixed with sugar and milk and then cooled.',2],
+  ['D','Doctors say that dark chocolate, eaten in small amounts, can be good for the heart and can even improve your mood. However, milk chocolate and sweets contain a lot of sugar and fat. Eating too many of them can lead to problems with teeth and weight.',3],
+  ['E','Belgium produces about 220,000 tonnes of chocolate every year and has more than two thousand chocolate shops. Belgian chocolatiers are known for their pralines — small sweets with soft fillings, invented in Brussels in 1912. Many recipes are kept as family secrets and passed down from parents to children.',5],
+  ['F','If you want to know more, visit one of the chocolate museums. In Cologne, Germany, visitors can see a small tropical forest with real cocoa trees, watch chocolate being made and taste it from a chocolate fountain. There is also a chocolate museum in Pokrov, a small town not far from Moscow.',6]
+ ],extra:4,extraEx:'Текст E о Бельгии, но Бельгия не <b>выращивает</b> какао — она делает шоколад. Какая страна выращивает больше всего бобов, не сказано → вопрос <b>5 лишний</b>.',
+ tfTitle:'Paws and Hearts',
+ tf:'When Ilya Morozov turned fourteen, he asked his parents for a dog. His parents said no: they both worked long hours, and they were sure that the dog would spend all day alone in the flat. Instead, Ilya’s mother suggested that he should become a volunteer at the local animal shelter, which was just a ten-minute walk from their home.<br><br>On his first visit, Ilya was shocked. The shelter was much bigger than he had expected, with more than two hundred dogs and about fifty cats. Most of the animals had been found in the streets, but some had been brought by owners who could no longer look after them. The manager, a cheerful woman called Svetlana, explained the rules: volunteers had to be at least fourteen, and they had to come at least twice a week.<br><br>At first, Ilya’s work was not very exciting. He cleaned the cages, washed bowls and carried heavy bags of food. “I was ready to give up after the first week,” he admits. “My back hurt, and the dogs didn’t even look at me.” But Svetlana told him to be patient, and soon he was allowed to take the dogs for walks in the park.<br><br>One of the dogs, an old grey mongrel called Bars, became Ilya’s favourite. Bars had lived at the shelter for three years, and nobody wanted to take him because he was old and a little afraid of people. Ilya spent hours with him, teaching him simple commands and taking photos of him for the shelter’s page on social media.<br><br>The photos worked. A month later, a retired teacher saw Bars on the website and came to meet him. Ilya was happy for his friend, but on the day Bars left the shelter, he could hardly hold back his tears. Now the teacher sends him photos of Bars every week, and Ilya sometimes visits them on Sundays.<br><br>Ilya has been volunteering for more than a year now. He has helped to find homes for twelve animals, and he has started a photography club for other young volunteers. His parents are so proud of him that they have finally changed their minds: next summer, when his mother starts working from home, the family is going to adopt a dog from the shelter.',
+ st:[
+  ['Ilya’s parents refused to get a dog because they didn’t like animals.',1,'Причина другая: <span class="en">they both worked long hours</span> и собака была бы одна → <b>False</b>.'],
+  ['The shelter was located close to Ilya’s home.',0,'<span class="en">just a ten-minute walk from their home</span> → <b>True</b>.'],
+  ['All the animals in the shelter had been found in the streets.',1,'<span class="en">Most</span>, но не все: <span class="en">some had been brought by owners</span> → <b>False</b>.'],
+  ['Volunteers had to come to the shelter every day.',1,'<span class="en">at least twice a week</span> → <b>False</b>.'],
+  ['Ilya enjoyed his work from the very first day.',1,'<span class="en">I was ready to give up after the first week</span> → <b>False</b>.'],
+  ['Bars had been brought to the shelter by his previous owner.',2,'Сказано только, что Барс жил в приюте три года. Как он туда попал — не сказано → <b>Not stated</b>.'],
+  ['Ilya’s family is planning to adopt a dog.',0,'<span class="en">the family is going to adopt a dog from the shelter</span> → <b>True</b>.']
+ ]}
+];
+
+
+/* ================= TEST BANKS: new test without repeats ================= */
+function testBank(host,pool,key,size,label){
+  if(!host) return; host.innerHTML='';
+  const bar=el('div','tbar a',''); const list=el('div','tlist'); host.append(bar,list);
+  const sk='oge-used-'+key;
+  const getUsed=()=>{ try{ return new Set(JSON.parse(store.get(sk)||'[]')); }catch(e){ return new Set(); } };
+  let round=+(store.get(sk+'-n')||0), cur=[];
+  function draw(first){
+    let used=getUsed(); let free=pool.map((_,i)=>i).filter(i=>!used.has(i));
+    let wrapped=false; if(free.length<Math.min(size,pool.length)){ used=new Set(); free=pool.map((_,i)=>i); wrapped=true; }
+    cur=shuffle(free).slice(0,size); cur.forEach(i=>used.add(i)); store.set(sk,JSON.stringify([...used]));
+    if(!first){ round++; store.set(sk+'-n',String(round)); }
+    list.innerHTML=''; cur.forEach((i,k)=>{ const it=pool[i]; const q=it.s?buildGap(it,k+1):buildMC(it,k+1); q.classList.remove('a'); list.appendChild(q); });
+    upd(used.size);
+    if(wrapped&&!first){ toast('🏆',`Ты прошёл все ${pool.length} заданий! Начинаем новый круг`); say(`Курлык! Все ${pool.length} заданий пройдены — начинаем сначала ❤️`,'good',3500); }
+  }
+  function upd(n){ const done=$$('.q.done-ok,.q.done-bad',list).length, ok=$$('.q.done-ok',list).length;
+    bar.innerHTML=`<div class="tinfo"><b>${label}</b><span>Банк: <b>${pool.length}</b> заданий · новых осталось: <b>${pool.length-(n??getUsed().size)}</b></span><span>В этом тесте: <b>${ok}</b> из <b>${cur.length}</b>${done===cur.length&&cur.length?' — готово!':''}</span></div><button class="btn tnew" type="button">🔄 Новый тест</button>`;
+    $('.tnew',bar).onclick=()=>{ ac(); sfx.flip(); draw(false); const s=slides[cur_()]; if(s) s.scrollTo({top:host.offsetTop+(host.closest('.inner')?.offsetTop||0)-20,behavior:reduced?'auto':'smooth'}); };
+  }
+  list.addEventListener('answered',()=>{ upd(); const ok=$$('.q.done-ok',list).length, done=$$('.q.done-ok,.q.done-bad',list).length; if(done===cur.length){ const r=ok/cur.length; setTimeout(()=>{ if(r===1){ sfx.win(); const b=bar.getBoundingClientRect(); confetti(b.left+b.width/2,b.top+30,60); say('Идеально! Жми «Новый тест» — там другие задания 🔄','good',3500); } else say(`${ok} из ${cur.length}. Разбери ошибки и жми «Новый тест» 🔄`,'',3500); },500); } });
+  draw(true);
+}
+const cur_=()=>cur;
+testBank($('#q-tenses'),BANK_TENSES,'tenses',10,'⏰ Времена глагола');
+testBank($('#q-passive'),BANK_PASSIVE,'passive',10,'🏗 Пассив, if и I wish');
+testBank($('#q-forms'),BANK_FORMS,'forms',10,'📈 Сравнение, местоимения, числа');
+testBank($('#q-wf'),BANK_WF,'wf',10,'🔤 Словообразование 29–34');
+testBank($('#q-mix'),BANK_ALLG.concat(BANK_WF),'mix',15,'🎲 Смешанный тест 20–34');
+
+/* ================= READING PRACTICE SLIDES ================= */
+RX.forEach((R,ri)=>{
+  $('#'+R.id+'q').innerHTML=R.q12.map((s,i)=>`<div><span class="num">${i+1}</span><span class="en">${s}</span></div>`).join('');
+  const h=$('#'+R.id+'t');
+  R.t12.forEach(([L,txt,a])=>{ const it={text:`<span class="lbl">${L}</span>${txt}`,q:`Какой вопрос подходит к тексту ${L}?`,o:['1','2','3','4','5','6','7'],a,ex:`Ответ на вопрос <b>${a+1}</b> — <span class="en">${R.q12[a]}</span> — есть именно в тексте ${L}.`+(L==='F'?` ${R.extraEx}`:'')}; const q=buildMC(it,L); $('.opts',q).classList.add('n7'); h.appendChild(q); });
+  $('#'+R.id+'p').innerHTML=`<span class="lbl">${R.tfTitle}</span> ${R.tf}`;
+  renderList($('#'+R.id+'s'),R.st.map(([q,a,ex])=>({q,o:TF,a,ex})),'mc',13);
+});
+
+/* ================= TEFI v8: no repeats across pages ================= */
+Object.entries(TIPS_ADD).forEach(([k,arr])=>{ TIPS[k]=(TIPS[k]||[]).concat(arr); });
+FACTS_SEC.topics=FACTS_SEC.topics.concat(FACTS.filter(f=>!FACTS_SEC.topics.includes(f)));
+const secKey=s=>{ if(!s) return 'intro'; if(s.id==='s-topics') return 'topics'; return ([...s.classList].find(c=>c.startsWith('sec-'))||'sec-intro').replace('sec-',''); };
+const seenKey='oge-tefi-seen';
+let SEEN=(()=>{ try{ return new Set(JSON.parse(store.get(seenKey)||'[]')); }catch(e){ return new Set(); } })();
+const markSeen=t=>{ SEEN.add(t); if(SEEN.size>400) SEEN=new Set([...SEEN].slice(-200)); store.set(seenKey,JSON.stringify([...SEEN])); };
+function pickFrom(arrs){ for(const arr of arrs){ const fresh=shuffle(arr.filter(x=>!SEEN.has(x))); if(fresh.length){ markSeen(fresh[0]); return fresh[0]; } } const all=arrs.flat(); arrs.flat().forEach(x=>SEEN.delete(x)); const x=rnd(all); markSeen(x); return x; }
+const ALLFACTS=Object.values(FACTS_SEC).flat();
+const factFor=k=>pickFrom([FACTS_SEC[k]||[],ALLFACTS]);
+const hackFor=k=>pickFrom([HACKS[k]||[],k==='topics'?HACKS.intro:[],Object.values(HACKS).flat()]);
+const tipFor=k=>pickFrom([TIPS[k==='topics'?'intro':k]||TIPS.intro]);
+const tefiN={};
+function nextLine2(k){ tefiN[k]=(tefiN[k]||0)+1; const m=tefiN[k]%3; if(m===1) return ['Совет от Тефи',tipFor(k),'💡']; if(m===2) return ['Лайфхак для запоминания',hackFor(k),'🧠']; return ['А ты знал?',factFor(k),'🤓']; }
+function refreshFacts(s){ if(!s) return; const k=secKey(s);
+  $$('.fact',s).forEach(f=>{ const body=f.children[1]; if(body) body.innerHTML=`<b>Знаешь ли ты?</b> ${factFor(k)} <button class="btn ghost small fmore" type="button">Ещё факт</button>`; const b=$('.fmore',f); if(b) b.onclick=()=>{ sfx.pop(); refreshFacts1(f,k); }; });
+  $$('.hackbox',s).forEach(h=>fillHack(h,k)); }
+function refreshFacts1(f,k){ f.children[1].innerHTML=`<b>Знаешь ли ты?</b> ${factFor(k)} <button class="btn ghost small fmore" type="button">Ещё факт</button>`; $('.fmore',f).onclick=()=>{ sfx.pop(); refreshFacts1(f,k); }; }
+function fillHack(h,k){ h.innerHTML=`<div class="hi">🧠</div><div><b>Лайфхак Тефи</b> ${hackFor(k)} <button class="btn ghost small hmore" type="button">Ещё лайфхак</button></div>`; $('.hmore',h).onclick=()=>{ sfx.pop(); fillHack(h,k); }; }
+['s-topics','s-l1','s-rhead','s-rtf','s-rx1','s-rx2','s-gram','s-tenses','s-qt','s-passive','s-qp','s-forms','s-qf','s-verbs','s-wf1','s-wf2','s-wf3','s-qwf','s-mail1','s-mail2','s-sp1','s-sp3'].forEach(id=>{ const s=$('#'+id); if(!s) return; const inner=$('.inner',s); if(!$('.fact',s)){ const f=el('div','fact a','<div class="fi">🤓</div><div></div>'); inner.appendChild(f); } const h=el('div','hackbox a'); inner.appendChild(h); });
+/* dedicated lifehacks slide */
+(()=>{ const host=$('#hacksAll'); if(!host) return; const NAMES={intro:'Как учить вообще',topics:'Слова и темы',l:'Аудирование',r:'Чтение',g:'Грамматика',wf:'Словообразование',w:'Письмо',s:'Устная часть',t:'День экзамена'}; const ICO={intro:'🚀',topics:'📚',l:'🎧',r:'📖',g:'🧩',wf:'🔤',w:'✉️',s:'🎙',t:'🏁'};
+  Object.entries(NAMES).forEach(([k,n])=>{ const d=el('details','acc'); d.innerHTML=`<summary><span class="ico">${ICO[k]}</span><span><span class="t">${n}</span><span class="s">${HACKS[k].length} лайфхаков</span></span><span class="chev">+</span></summary><div class="body"><ul class="hlist">${HACKS[k].map(x=>`<li>${x}</li>`).join('')}</ul></div>`; d.addEventListener('toggle',()=>{ if(d.open){ ac(); sfx.pop(); say(`Попробуй хотя бы один лайфхак сегодня! 🧠`,'',2200); } }); host.appendChild(d); }); })();
+setTimeout(()=>refreshFacts(slides[cur]),50);
+window.__T={BANK_TENSES,BANK_PASSIVE,BANK_FORMS,BANK_WF,buildGap};
+
 /* ================= NAVIGATION ================= */
 slides=$$('.slide');
 slides.forEach(s=>{ let i=0; $$('.a',s).forEach(a=>{ if(!a.style.getPropertyValue('--i')) a.style.setProperty('--i',Math.min(i,14)); i++; }); });
@@ -2454,6 +2905,7 @@ function go(n){
   slides[n].scrollTop=0;
   if(cur!==-1) sfx.tick();
   cur=n;
+  try{ refreshFacts(slides[n]); }catch(e){}
   const s=slides[n], sec=secOf(s);
   document.body.className=sec;
   setSky(sec.replace('sec-',''));
